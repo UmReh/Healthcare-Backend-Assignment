@@ -1,4 +1,4 @@
-# Healthcare Backend API
+# Healthcare Backend
 
 ## Overview
 
